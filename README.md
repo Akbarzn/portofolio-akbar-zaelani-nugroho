@@ -1,22 +1,34 @@
 # Portfolio — Akbar Zaelani Nugroho
 
 Portfolio Next.js (App Router, TypeScript, Tailwind CSS 4) untuk Akbar Zaelani Nugroho —
-Full-Stack Developer & L2 SOC Analyst, Bandung.
+Full-Stack Developer & L1 SOC Analyst, Bandung.
+
+**Live demo:** https://instant-ivory-uaxlekd.tmp.now
 
 Highlight: **Lanyard interaktif di hero** — kartu ID yang menggantung dengan tali lanyard,
-bisa ditarik untuk mengayun (fisika pendulum), diklik untuk membalik ke sisi kontak,
-dan ada tombol “Goyangkan lanyard”.
+bisa ditarik untuk mengayun (fisika pendulum), diklik untuk membalik kartu
+(depan: foto + nama, belakang: QR LinkedIn).
 
 ## Isi
 
 - Hero + Lanyard (`src/components/Lanyard.tsx`)
-- Tentang, Pendidikan, Pengalaman (Xcode, PTDI, Stechoq)
-- Proyek (Triase Alert SOC, PMS PTDI, Material Supply, E-Menu QR)
-- Skills, Sertifikasi (Xcode Bootcamp #10, BNSP, MSIB, TOEFL 477) — file PDF asli
-  sertifikat ada di `public/certificates/` dan bisa dilihat / di-download dari
-  section Sertifikasi di web
+- Tentang — tiga kartu: Full-Stack, SOC & Security, Otomasi (+ Pendidikan)
+- Magang & Pelatihan — ringkasan Kontribusi Profesional + pengalaman
+  (Xcode L1 SOC Analyst, PTDI, Stechoq MSIB)
+- Proyek Pilihan — 8 proyek kurasi, tiap kartu berisi masalah → solusi,
+  stack, link GitHub, dan link demo kalau ada:
+  Triase Alert SOC, Project Management System PTDI, Sistem Inventory &
+  Supply Chain MSIB, Material Supply Management, Health Management System,
+  E-Menu QR Bakso, DocuChat (mini-RAG), MailPilot (triase email AI)
+- Spesialisasi & Tech Stack — dikelompokkan (Web & Back-End, Database,
+  Cyber Security, Auth & Otomasi)
+- Sertifikasi (Xcode Bootcamp #10, BNSP, MSIB, Kampus Merdeka, TOEFL 477) —
+  file PDF asli sertifikat ada di `public/certificates/` dan bisa dilihat /
+  di-download dari section Sertifikasi di web
 - Kontak + Download CV (`public/cv-akbar-zaelani-nugroho.pdf`)
 
+Data terpusat di `src/data/portfolio.ts` — edit di sana untuk update isi
+(profil, pengalaman, proyek, skills, sertifikasi).
 
 ## Menjalankan
 
@@ -33,6 +45,9 @@ npm run build
 npm run start
 ```
 
+Tidak butuh database dan tidak butuh environment variable — semua data statis
+di `src/data/portfolio.ts`. Deploy ke Vercel langsung dari repo ini.
+
 ## Struktur
 
 ```
@@ -48,4 +63,11 @@ src/
     portfolio.ts # profil, pengalaman, proyek, skills, sertifikasi
 public/
   cv-akbar-zaelani-nugroho.pdf
+  profile.jpg
+  certificates/  # PDF sertifikat asli
 ```
+
+## Proyek lain
+
+Repo GitHub: https://github.com/Akbarzn — aplikasi AI (DocuChat, MailPilot),
+sistem inventory MSIB, dan proyek lainnya ada di sana.
