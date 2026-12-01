@@ -36,7 +36,7 @@ export const skillGroups = [
   },
   {
     title: "Database",
-    skills: ["MySQL", "Prisma ORM"],
+    skills: ["MySQL", "SQL Server", "Prisma ORM"],
   },
   {
     title: "Cyber Security",
