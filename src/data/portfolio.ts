@@ -25,7 +25,7 @@ export const profile = {
 export const stats = [
   { value: "3,55", label: "IPK / 4,00" },
   { value: "3", label: "Pengalaman magang" },
-  { value: "7", label: "Proyek Pilihan" },
+  { value: "8", label: "Proyek Pilihan" },
   { value: "5", label: "Sertifikasi" },
 ];
 
@@ -127,6 +127,20 @@ export const projects: Project[] = [
     gallery: ["/projects/soc.png", "/projects/soc-flowchart.png"],
   },
   {
+    slug: "project-management-ptdi",
+    title: "Project Management System — PTDI",
+    subtitle: "Web Developer Intern — PT Dirgantara Indonesia",
+    description:
+      "Sistem manajemen proyek untuk divisi IT PT Dirgantara Indonesia: client mengajukan project, manager menyetujui dan membentuk tim otomatis, lalu progres dan biaya tiap project terpantau dalam satu tempat.",
+    details:
+      "Tim dibentuk otomatis oleh algoritma Least Load ke 5 role tetap — Business Analyst, Programmer, Database Functional, Quality Test, SysAdmin — dipetakan dari tingkat kesulitan 1–5 ke level Junior sampai Lead. Karyawan dengan 4 project aktif atau lebih dianggap overload dan tidak dipilih; progres harian dibatasi 7 jam dan biaya project dihitung dari jam kerja dikali tarif per jam.",
+    stack: ["Laravel 12", "Blade", "MySQL", "PHP"],
+    highlight: "Internship",
+    repo: "https://github.com/Akbarzn/Project_Management",
+    image: "/projects/ptdi.png",
+    gallery: ["/projects/ptdi.png", "/projects/ptdi-login.png", "/projects/ptdi-karyawan.png", "/projects/ptdi-client.png", "/projects/ptdi-request.png"],
+  },
+  {
     slug: "inventory-supply-chain",
     title: "Sistem Inventory & Supply Chain",
     subtitle: "MSIB — PT Stechoq Robotika Indonesia",
@@ -191,7 +205,7 @@ export const projects: Project[] = [
     highlight: "Kerja Praktik",
     repo: "https://github.com/Akbarzn/E-Menu-Bakso-Berbasis-QRCode",
     image: "/projects/emenu.png",
-    gallery: ["/projects/emenu.png"],
+    gallery: ["/projects/emenu.png", "/projects/emenu-login.png", "/projects/emenu-dashboard.png", "/projects/emenu-menu.png", "/projects/emenu-qr.png"],
   },
   {
     slug: "docuchat",

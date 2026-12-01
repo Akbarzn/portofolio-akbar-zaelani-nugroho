@@ -157,7 +157,7 @@ export default function Home() {
           <SectionHeading
             kicker="Proyek"
             title="Proyek Pilihan"
-            desc="Tujuh proyek pilihan — dari skripsi SOC dan sistem supply chain Industry 4.0 sampai aplikasi AI (DocuChat & MailPilot) dan Battery Stock Manager. Klik kartu untuk melihat detail tiap proyek."
+            desc="Delapan proyek pilihan — dari skripsi SOC dan sistem supply chain Industry 4.0 sampai aplikasi AI (DocuChat & MailPilot) dan Battery Stock Manager. Klik kartu untuk melihat detail tiap proyek."
           />
           <ProjectsSection projects={projects} />
         </section>
