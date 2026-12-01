@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Akbar Zaelani Nugroho — Full-Stack Developer & SOC Analyst",
   description:
-    "Portfolio Akbar Zaelani Nugroho: Full-Stack Developer & L2 SOC Analyst dari Bandung. Laravel, Next.js, Wazuh SIEM, Penetration Testing. Lulusan S1 Teknik Informatika Universitas Langlangbuana, IPK 3,55.",
+    "Portfolio Akbar Zaelani Nugroho: Full-Stack Developer & L1 SOC Analyst dari Bandung. Laravel, Next.js, Wazuh SIEM, Penetration Testing. Lulusan S1 Teknik Informatika Universitas Langlangbuana, IPK 3,55.",
   openGraph: {
     title: "Akbar Zaelani Nugroho — Portfolio",
     description: "Full-Stack Developer & SOC Analyst — Bandung, Indonesia.",

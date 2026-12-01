@@ -1,7 +1,9 @@
 import Navbar from "@/components/Navbar";
 import Lanyard from "@/components/Lanyard";
+import ProjectsSection from "@/components/ProjectsSection";
 import {
   certifications,
+  contributions,
   education,
   experiences,
   profile,
@@ -101,7 +103,7 @@ export default function Home() {
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
               <h3 className="font-bold text-white">🛡️ SOC &amp; Security</h3>
               <p className="mt-2 text-sm leading-relaxed text-zinc-400">
-                L2 SOC Analyst di Xcode: Wazuh SIEM, Grafana, Prometheus, log analysis, triase alert, dan penetration testing (OWASP Top 10).
+                L1 SOC Analyst di Xcode: Wazuh SIEM, Grafana, Prometheus, log analysis, triase alert, dan penetration testing (OWASP Top 10).
               </p>
             </div>
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
@@ -126,7 +128,7 @@ export default function Home() {
 
         {/* PENGALAMAN */}
         <section id="pengalaman" className="scroll-mt-24 border-t border-zinc-800 py-14">
-          <SectionHeading kicker="Pengalaman" title="Magang & Pelatihan" />
+          <SectionHeading kicker="Pengalaman" title="Magang & Pelatihan" desc={contributions} />
           <div className="space-y-4">
             {experiences.map((exp) => (
               <article key={exp.company} className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
@@ -155,32 +157,14 @@ export default function Home() {
           <SectionHeading
             kicker="Proyek"
             title="Proyek Pilihan"
-            desc="Dari skripsi SOC sampai sistem manufaktur Industry 4.0 dan sistem kasir QR."
+            desc="Sembilan proyek pilihan — dari skripsi SOC dan sistem supply chain Industry 4.0 sampai aplikasi AI (DocuChat & MailPilot) dan Battery Stock Manager. Klik kartu untuk melihat detail tiap proyek."
           />
-          <div className="grid gap-4 md:grid-cols-2">
-            {projects.map((p) => (
-              <article key={p.title} className="flex flex-col rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 transition hover:border-emerald-500/40">
-                <span className="w-fit rounded-full bg-zinc-800 px-2.5 py-1 text-[11px] font-bold text-emerald-300">
-                  {p.highlight}
-                </span>
-                <h3 className="mt-3 text-lg font-bold text-white">{p.title}</h3>
-                <p className="text-sm font-medium text-zinc-400">{p.subtitle}</p>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-zinc-400">{p.description}</p>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {p.stack.map((s) => (
-                    <span key={s} className="rounded-md border border-zinc-700 bg-zinc-800 px-2 py-1 text-xs text-zinc-200">
-                      {s}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            ))}
-          </div>
+          <ProjectsSection projects={projects} />
         </section>
 
         {/* SKILLS */}
         <section id="skills" className="scroll-mt-24 border-t border-zinc-800 py-14">
-          <SectionHeading kicker="Skills" title="Tools & Teknologi" />
+          <SectionHeading kicker="Skills" title="Spesialisasi & Tech Stack" />
           <div className="grid gap-4 md:grid-cols-2">
             {skillGroups.map((g) => (
               <div key={g.title} className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">

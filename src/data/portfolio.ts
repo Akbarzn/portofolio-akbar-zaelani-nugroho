@@ -2,17 +2,17 @@ export const profile = {
   name: "Akbar Zaelani Nugroho",
   shortName: "Akbar ZN",
   initials: "AZ",
-  role: "Full-Stack Developer & SOC Analyst",
+  role: "Full-Stack Developer & L1 SOC Analyst",
   tagline:
     "Lulusan S1 Teknik Informatika (IPK 3,55) peminatan Cyber Security. Membangun web app yang rapi, dan menjaga sistem tetap aman.",
   location: "Bandung, Indonesia",
   email: "akbarzn13@gmail.com",
   phone: "+62 857-2382-3649",
-  linkedin: "https://linkedin.com/in/akbarzn",
-  linkedinLabel: "linkedin.com/in/akbarzn",
+  linkedin: "https://linkedin.com/in/akbar-zaelani-204612298",
+  linkedinLabel: "linkedin.com/in/akbar-zaelani-204612298",
   instagram: "https://instagram.com/akbarzn",
   instagramLabel: "@akbarzn",
-  github: "https://github.com/akbarzn1311",
+  github: "https://github.com/Akbarzn",
   university: "Universitas Langlangbuana",
   degree: "S1 Teknik Informatika",
   gpa: "3,55 / 4,00",
@@ -25,14 +25,14 @@ export const profile = {
 export const stats = [
   { value: "3,55", label: "IPK / 4,00" },
   { value: "3", label: "Pengalaman magang" },
-  { value: "4+", label: "Proyek web & SOC" },
-  { value: "2", label: "Sertifikasi utama" },
+  { value: "9", label: "Proyek Pilihan" },
+  { value: "5", label: "Sertifikasi" },
 ];
 
 export const skillGroups = [
   {
     title: "Web & Back-End",
-    skills: ["Laravel", "Vue.js", "React", "Next.js", "Node.js", "Express.js", "REST API"],
+    skills: ["Laravel", "CodeIgniter", "Vue.js", "React", "Next.js", "Node.js", "Express.js", "REST API"],
   },
   {
     title: "Database",
@@ -59,7 +59,7 @@ export const skillGroups = [
 export const experiences = [
   {
     company: "Xcode",
-    role: "L2 SOC Analyst — Magang",
+    role: "L1 SOC Analyst — Magang",
     period: "16 Des 2025 – 17 Feb 2026",
     location: "Yogyakarta",
     points: [
@@ -74,8 +74,9 @@ export const experiences = [
     period: "15 Sep – 15 Des 2025",
     location: "Bandung (Hybrid)",
     points: [
-      "Membangun Project Management System berbasis web untuk divisi IT memantau progres dan status proyek.",
-      "Laravel 12 + Blade dengan layered architecture, database MySQL, di bawah bimbingan langsung Manager IT.",
+      "Membangun Project Management System untuk divisi IT (Laravel 12 + Blade, layered architecture, MySQL): client/divisi lain request project atau update, manager approve lalu tentukan jadwal dan timnya (repo: Akbarzn/Project_Management).",
+      "Algoritma Least Load membagi tim otomatis ke 5 role tetap (Business Analyst, Programmer, Database Functional, Quality Test, SysAdmin), dipetakan dari kesulitan 1–5 ke level Junior–Lead; karyawan dengan ≥4 project aktif dianggap overload dan tidak dipilih.",
+      "Karyawan update progres harian (maksimal 7 jam/hari); biaya project terhitung otomatis dari jam kerja × tarif per jam, jadi manager bisa memantau keuangan tiap project.",
     ],
     tag: "Full-Stack",
   },
@@ -85,45 +86,170 @@ export const experiences = [
     period: "6 Sep – 31 Des 2024",
     location: "Bandung (Remote)",
     points: [
-      "Website Material Supply Management & Monitoring untuk manufaktur: Vue.js + Node.js / Express.js.",
-      "Fitur manajemen material, auth JWT, role-based access (PH Operator & WH Operator), database MySQL + Prisma ORM.",
+      "Membangun sistem supply chain & inventory management untuk manufaktur: frontend Vue.js (inventory-manajement-fr) dan backend Node.js/Express.js (inventory-manajement-be).",
+      "Website Material Supply Management & Monitoring (msib-materialSupply): manajemen material, pelacakan stok, dan monitoring rantai pasok.",
+      "Auth JWT, role-based access (PH Operator & WH Operator), database PostgreSQL + Prisma ORM.",
     ],
     tag: "Full-Stack",
   },
 ];
 
-export const projects = [
+export const contributions =
+  "Saya bertanggung jawab penuh atas pengembangan sistem di tempat magang: sistem manajemen proyek untuk divisi IT PTDI (request → approval → tim otomatis → progres & biaya), sistem inventory & supply chain manufaktur untuk MSIB Stechoq (Vue + Express + Prisma, JWT, role-based access), serta otomasi triase alert SOC yang memangkas 26.904 alert menjadi 135 notifikasi. Di luar magang, saya membangun aplikasi AI (DocuChat & MailPilot) di atas Groq API dan sistem e-menu QR untuk warung bakso.";
+
+export type Project = {
+  slug: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  details?: string;
+  stack: string[];
+  highlight: string;
+  status?: string;
+  repo?: string;
+  demo?: string;
+  image?: string;
+  gallery?: string[];
+};
+
+export const projects: Project[] = [
   {
+    slug: "triase-alert-soc",
     title: "Otomatisasi Triase Alert SOC",
     subtitle: "Skripsi — Universitas Langlangbuana",
     description:
-      "Triase alert berbasis evidence dengan Wazuh + n8n, terintegrasi VirusTotal, Telegram, dan analisis LLM (Gemini & Grok) untuk rekomendasi mitigasi dan mengurangi alert fatigue.",
-    stack: ["Wazuh", "n8n", "VirusTotal", "Telegram", "Gemini", "Grok"],
+      "Sistem otomasi triase alert SOC yang memeriksa bukti tiap alert — berhasil, diblokir, atau tanpa dampak — sebelum notifikasi dikirim ke analis. Dari 26.904 alert seminggu, hanya 135 notifikasi yang sampai (turun 99,50%).",
+    details:
+      "Alur n8n enam langkah: webhook menerima alert, klasifikasi serangan, normalisasi, validasi bukti, kueri VirusTotal dan threat intelligence, lalu keputusan akhir sebelum notifikasi Telegram. Klasifikasi Groq mencapai 87% berbanding Gemini 76%, dengan rata-rata waktu triase 7,42 detik per alert.",
+    stack: ["Wazuh", "n8n", "VirusTotal", "Telegram", "Gemini", "Groq"],
     highlight: "Skripsi",
+    image: "/projects/soc.png",
+    gallery: ["/projects/soc.png", "/projects/soc-flowchart.png"],
   },
   {
+    slug: "project-management-ptdi",
     title: "Project Management System — PTDI",
-    subtitle: "Web Developer Intern",
+    subtitle: "Web Developer Intern — PT Dirgantara Indonesia",
     description:
-      "Sistem web untuk divisi IT PT Dirgantara Indonesia memantau progres dan status proyek, dengan layered architecture dan dokumentasi sistem lengkap.",
+      "Sistem manajemen proyek untuk divisi IT PT Dirgantara Indonesia: client mengajukan project, manager menyetujui dan membentuk tim otomatis, lalu progres dan biaya tiap project terpantau dalam satu tempat.",
+    details:
+      "Tim dibentuk otomatis oleh algoritma Least Load ke 5 role tetap — Business Analyst, Programmer, Database Functional, Quality Test, SysAdmin — dipetakan dari tingkat kesulitan 1–5 ke level Junior sampai Lead. Karyawan dengan 4 project aktif atau lebih dianggap overload dan tidak dipilih; progres harian dibatasi 7 jam dan biaya project dihitung dari jam kerja dikali tarif per jam.",
     stack: ["Laravel 12", "Blade", "MySQL", "PHP"],
     highlight: "Internship",
+    repo: "https://github.com/Akbarzn/Project_Management",
+    image: "/projects/ptdi.png",
+    gallery: ["/projects/ptdi.png"],
   },
   {
+    slug: "inventory-supply-chain",
+    title: "Sistem Inventory & Supply Chain",
+    subtitle: "MSIB — PT Stechoq Robotika Indonesia",
+    description:
+      "Sistem inventory dan supply chain untuk manufaktur: operator mengelola stok dan peminjaman barang, admin memverifikasi, dengan akses berbasis peran dan riwayat lengkap.",
+    details:
+      "Admin mengelola pengguna, barang, dan transaksi; user meminjam dan mengembalikan barang dengan status yang diverifikasi admin. Semua tercatat di riwayat lengkap, dengan login berbasis peran (admin/user) dan token JWT.",
+    stack: ["Vue.js", "Node.js", "Express.js", "Prisma", "PostgreSQL", "JWT"],
+    highlight: "Industry 4.0",
+    repo: "https://github.com/Akbarzn/inventory-manajement",
+    demo: "https://instant-zephyr-m0udh62-akbarzns-projects.vercel.app",
+    image: "/projects/inventory.png",
+    gallery: ["/projects/inventory.png", "/projects/inventory-transactions.png", "/projects/inventory-login.png"],
+  },
+  {
+    slug: "material-supply",
     title: "Material Supply Management",
     subtitle: "MSIB — PT Stechoq Robotika Indonesia",
     description:
-      "Website manajemen & monitoring material untuk sektor manufaktur Industry 4.0, mendukung efisiensi rantai pasok dan pelacakan material.",
-    stack: ["Vue.js", "Node.js", "Express.js", "Prisma", "MySQL", "JWT"],
+      "Website untuk mengelola dan memonitor material tekstil — dari pencatatan material sampai pelacakan penggunaannya — supaya rantai pasok lebih efisien dan terpantau.",
+    details:
+      "PH Operator mengajukan SPK ke WH Operator; WH menerima dan memprosesnya, dan stok material berkurang otomatis saat SPK selesai. Data live saat ini: 14 material tekstil dan 4 SPK dengan status DONE, ON_PROCESS, dan PENDING.",
+    stack: ["Vue.js", "Node.js", "Express.js", "Prisma", "PostgreSQL", "JWT"],
     highlight: "Industry 4.0",
+    repo: "https://github.com/Akbarzn/Technominds-Material-Supply",
+    demo: "https://technominds-frontend.vercel.app",
+    image: "/projects/material-supply.png",
+    gallery: [
+      "/projects/material-supply.png",
+      "/projects/ms-tables.png",
+      "/projects/ms-spk-masuk.png",
+      "/projects/ms-pengajuan-spk.png",
+      "/projects/ms-riwayat-ph.png",
+      "/projects/ms-riwayat-wh.png",
+      "/projects/ms-login.png",
+    ],
   },
   {
+    slug: "battery-stock-manager",
+    title: "Battery Stock Manager",
+    subtitle: "Proyek Mandiri — Stack PT Century",
+    description:
+      "Sistem internal stok & produksi baterai: kelola produk, transaksi stok masuk/keluar, dan order produksi — dengan peringatan stok menipis dan autentikasi JWT.",
+    details:
+      "Dibangun mengikuti stack PT Century: backend CodeIgniter 4 + SQL Server, frontend React + Vite. Versi demo yang ter-deploy berjalan tanpa backend — login, dashboard, CRUD produk, transaksi stok, dan order produksi memakai data contoh di browser.",
+    stack: ["CodeIgniter 4", "SQL Server", "React", "TypeScript", "JWT"],
+    highlight: "Full-Stack",
+    repo: "https://github.com/Akbarzn/battery-stock-manager",
+    demo: "https://quick-antimony-qn1z67w.tmp.now",
+    image: "/projects/battery-stock.png",
+    gallery: ["/projects/battery-stock.png", "/projects/battery-stock-login.png", "/projects/battery-stock-products.png", "/projects/battery-stock-transactions.png", "/projects/battery-stock-orders.png"],
+  },
+  {
+    slug: "health-management-system",
+    title: "Health Management System",
+    subtitle: "Proyek Mandiri",
+    description:
+      "Sistem manajemen kesehatan berbasis web untuk pengelolaan data layanan kesehatan, dengan backend dan frontend terpisah.",
+    details:
+      "Backend Express dengan autentikasi dan routing terpisah per modul; project ini backend-only tanpa frontend, sehingga tampilannya digambarkan lewat diagram arsitektur.",
+    stack: ["JavaScript", "Node.js"],
+    highlight: "Web App",
+    repo: "https://github.com/Akbarzn/Health-Management-System",
+    image: "/projects/health.png",
+    gallery: ["/projects/health.png"],
+  },
+  {
+    slug: "e-menu-bakso",
     title: "Sistem E-Menu Warung Bakso Lembur",
     subtitle: "Kerja Praktik",
     description:
-      "Sistem pemesanan menu berbasis QR code — setiap meja punya QR code sendiri, pelanggan bisa pesan langsung dari meja tanpa antre di kasir.",
-    stack: ["Web App", "QR Code", "MySQL"],
+      "E-menu berbasis QR code untuk warung bakso: tiap meja punya QR sendiri, pelanggan memindai, melihat menu, dan memesan langsung dari meja tanpa antre.",
+    details:
+      "Setiap meja mendapat QR code sendiri; pelanggan memindai, memilih menu, dan memesan langsung dari meja. Pesanan masuk ke dapur tanpa antre di kasir, dengan tombol checkout di akhir.",
+    stack: ["PHP", "QR Code", "MySQL"],
     highlight: "Kerja Praktik",
+    repo: "https://github.com/Akbarzn/E-Menu-Bakso-Berbasis-QRCode",
+    image: "/projects/emenu.png",
+    gallery: ["/projects/emenu.png"],
+  },
+  {
+    slug: "docuchat",
+    title: "DocuChat — Tanya Jawab Dokumen (mini-RAG)",
+    subtitle: "Aplikasi AI — Groq API",
+    description:
+      "Chatbot mini-RAG untuk tanya-jawab dokumen: upload PDF/.txt/.md, lalu tanyakan isinya — jawaban diambil dari potongan dokumen yang relevan beserta sumbernya.",
+    details:
+      "Dokumen dipecah menjadi potongan teks dan dicari yang paling relevan dengan pertanyaan; jawaban disusun dari potongan tersebut dan selalu disertai sumbernya. Berjalan dengan Groq (openai/gpt-oss-20b) tanpa database.",
+    stack: ["Next.js", "TypeScript", "Groq API", "Tailwind CSS"],
+    highlight: "AI App",
+    repo: "https://github.com/Akbarzn/docuchat-rag",
+    demo: "https://instant-lilac-ehr9uhq-akbarzns-projects.vercel.app",
+    image: "/projects/docuchat.png",
+    gallery: ["/projects/docuchat.png"],
+  },
+  {
+    slug: "mailpilot",
+    title: "MailPilot — Triase Email AI",
+    subtitle: "Aplikasi AI — Groq API",
+    description:
+      "Triase email berbasis AI: tempel email, lalu dapatkan kategori, prioritas, ringkasan, action item, dan tiga draf balasan siap kirim.",
+    details:
+      "Setiap email yang ditempel dianalisis menjadi kategori, prioritas, ringkasan, dan action item, lalu dibuatkan tiga draf balasan dengan nada berbeda. Berjalan dengan Groq (openai/gpt-oss-20b) tanpa database.",
+    stack: ["Next.js", "TypeScript", "Groq API", "Tailwind CSS"],
+    highlight: "AI App",
+    repo: "https://github.com/Akbarzn/mailpilot",
+    demo: "https://swift-delta-pjy7fu9-akbarzns-projects.vercel.app",
+    image: "/projects/mailpilot.png",
+    gallery: ["/projects/mailpilot.png"],
   },
 ];
 
