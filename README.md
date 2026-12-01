@@ -17,7 +17,6 @@ dan ada tombol “Goyangkan lanyard”.
   section Sertifikasi di web
 - Kontak + Download CV (`public/cv-akbar-zaelani-nugroho.pdf`)
 
-Data terpusat di `src/data/portfolio.ts` — edit di sana untuk update isi.
 
 ## Menjalankan
 
