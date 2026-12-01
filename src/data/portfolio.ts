@@ -25,7 +25,7 @@ export const profile = {
 export const stats = [
   { value: "3,55", label: "IPK / 4,00" },
   { value: "3", label: "Pengalaman magang" },
-  { value: "9", label: "Proyek Pilihan" },
+  { value: "7", label: "Proyek Pilihan" },
   { value: "5", label: "Sertifikasi" },
 ];
 
@@ -127,20 +127,6 @@ export const projects: Project[] = [
     gallery: ["/projects/soc.png", "/projects/soc-flowchart.png"],
   },
   {
-    slug: "project-management-ptdi",
-    title: "Project Management System — PTDI",
-    subtitle: "Web Developer Intern — PT Dirgantara Indonesia",
-    description:
-      "Sistem manajemen proyek untuk divisi IT PT Dirgantara Indonesia: client mengajukan project, manager menyetujui dan membentuk tim otomatis, lalu progres dan biaya tiap project terpantau dalam satu tempat.",
-    details:
-      "Tim dibentuk otomatis oleh algoritma Least Load ke 5 role tetap — Business Analyst, Programmer, Database Functional, Quality Test, SysAdmin — dipetakan dari tingkat kesulitan 1–5 ke level Junior sampai Lead. Karyawan dengan 4 project aktif atau lebih dianggap overload dan tidak dipilih; progres harian dibatasi 7 jam dan biaya project dihitung dari jam kerja dikali tarif per jam.",
-    stack: ["Laravel 12", "Blade", "MySQL", "PHP"],
-    highlight: "Internship",
-    repo: "https://github.com/Akbarzn/Project_Management",
-    image: "/projects/ptdi.png",
-    gallery: ["/projects/ptdi.png"],
-  },
-  {
     slug: "inventory-supply-chain",
     title: "Sistem Inventory & Supply Chain",
     subtitle: "MSIB — PT Stechoq Robotika Indonesia",
@@ -192,20 +178,6 @@ export const projects: Project[] = [
     demo: "https://quick-antimony-qn1z67w.tmp.now",
     image: "/projects/battery-stock.png",
     gallery: ["/projects/battery-stock.png", "/projects/battery-stock-login.png", "/projects/battery-stock-products.png", "/projects/battery-stock-transactions.png", "/projects/battery-stock-orders.png"],
-  },
-  {
-    slug: "health-management-system",
-    title: "Health Management System",
-    subtitle: "Proyek Mandiri",
-    description:
-      "Sistem manajemen kesehatan berbasis web untuk pengelolaan data layanan kesehatan, dengan backend dan frontend terpisah.",
-    details:
-      "Backend Express dengan autentikasi dan routing terpisah per modul; project ini backend-only tanpa frontend, sehingga tampilannya digambarkan lewat diagram arsitektur.",
-    stack: ["JavaScript", "Node.js"],
-    highlight: "Web App",
-    repo: "https://github.com/Akbarzn/Health-Management-System",
-    image: "/projects/health.png",
-    gallery: ["/projects/health.png"],
   },
   {
     slug: "e-menu-bakso",
@@ -283,9 +255,11 @@ export const certifications = [
     file: "/certificates/sertifikat-kampus-merdeka-msib-batch-7.pdf",
   },
   {
-    title: "TOEFL ITP — 477",
-    detail: "Skor TOEFL ITP 477.",
-    period: "—",
+    title: "EPT — English Proficiency Test, 477",
+    detail:
+      "English Proficiency Test (EPT), Langlangbuana University Language Centre — skor total 477. Reg. 180/UNLA/PB/PP/12-22/IX/2026.",
+    period: "9 Sep 2026",
+    file: "/certificates/sertifikat-ept-477.pdf",
   },
 ];
 

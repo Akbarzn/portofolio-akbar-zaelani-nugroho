@@ -157,7 +157,7 @@ export default function Home() {
           <SectionHeading
             kicker="Proyek"
             title="Proyek Pilihan"
-            desc="Sembilan proyek pilihan — dari skripsi SOC dan sistem supply chain Industry 4.0 sampai aplikasi AI (DocuChat & MailPilot) dan Battery Stock Manager. Klik kartu untuk melihat detail tiap proyek."
+            desc="Tujuh proyek pilihan — dari skripsi SOC dan sistem supply chain Industry 4.0 sampai aplikasi AI (DocuChat & MailPilot) dan Battery Stock Manager. Klik kartu untuk melihat detail tiap proyek."
           />
           <ProjectsSection projects={projects} />
         </section>
@@ -249,7 +249,7 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-zinc-800 py-6 text-center text-xs text-zinc-500">
-        © 2026 {profile.name} — Dibangun dengan Next.js &amp; Tailwind CSS • Lanyard interaktif di hero
+        © 2026 {profile.name}
       </footer>
     </div>
   );
