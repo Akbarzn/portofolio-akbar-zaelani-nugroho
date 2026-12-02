@@ -137,8 +137,8 @@ export const projects: Project[] = [
     stack: ["Laravel 12", "Blade", "MySQL", "PHP"],
     highlight: "Internship",
     repo: "https://github.com/Akbarzn/Project_Management",
-    image: "/projects/ptdi.png",
-    gallery: ["/projects/ptdi.png", "/projects/ptdi-login.png", "/projects/ptdi-karyawan.png", "/projects/ptdi-client.png", "/projects/ptdi-request.png"],
+    image: "/projects/ptdi-dashboard.png",
+    gallery: ["/projects/ptdi-dashboard.png", "/projects/ptdi-semua-task.png", "/projects/ptdi-detail-project.png", "/projects/ptdi-tim-otomatis.png", "/projects/ptdi-breakdown-biaya.png", "/projects/ptdi-create-request-manager.png", "/projects/ptdi-persetujuan-baru.png", "/projects/ptdi-tugas-saya-citra.png", "/projects/ptdi-update-progress.png", "/projects/ptdi-riwayat-task.png", "/projects/ptdi-buat-request-client.png"],
   },
   {
     slug: "inventory-supply-chain",
