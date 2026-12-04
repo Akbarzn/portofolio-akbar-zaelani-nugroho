@@ -205,13 +205,6 @@ export default function Home() {
                     >
                       Lihat Sertifikat ↗
                     </a>
-                    <a
-                      href={c.file}
-                      download
-                      className="rounded-full border border-zinc-700 px-4 py-2 text-xs font-semibold text-zinc-100 transition hover:border-emerald-500/50"
-                    >
-                      Download PDF
-                    </a>
                   </div>
                 ) : (
                   <p className="mt-4 text-xs text-zinc-500">Dokumen tidak dilampirkan.</p>
