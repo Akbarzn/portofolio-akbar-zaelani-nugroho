@@ -4,7 +4,7 @@ export const profile = {
   initials: "AZ",
   role: "Full-Stack Developer & L1 SOC Analyst",
   tagline:
-    "Lulusan S1 Teknik Informatika (IPK 3,55) peminatan Cyber Security. Membangun web app yang rapi, dan menjaga sistem tetap aman.",
+    "Lulusan S1 Teknik Informatika (IPK 3,55). Membangun web app yang rapi, dan menjaga sistem tetap aman.",
   location: "Bandung, Indonesia",
   email: "akbarzn13@gmail.com",
   phone: "+62 857-2382-3649",
@@ -36,7 +36,7 @@ export const skillGroups = [
   },
   {
     title: "Database",
-    skills: ["MySQL", "SQL Server", "Prisma ORM"],
+    skills: ["MySQL", "PostgreSQL", "SQL Server", "Prisma ORM"],
   },
   {
     title: "Cyber Security",
@@ -181,11 +181,11 @@ export const projects: Project[] = [
   {
     slug: "battery-stock-manager",
     title: "Battery Stock Manager",
-    subtitle: "Proyek Mandiri — Stack PT Century",
+    subtitle: "Proyek Mandiri",
     description:
       "Sistem internal stok & produksi baterai: kelola produk, transaksi stok masuk/keluar, dan order produksi — dengan peringatan stok menipis dan autentikasi JWT.",
     details:
-      "Dibangun mengikuti stack PT Century: backend CodeIgniter 4 + SQL Server, frontend React + Vite. Versi demo yang ter-deploy berjalan tanpa backend — login, dashboard, CRUD produk, transaksi stok, dan order produksi memakai data contoh di browser.",
+      "Backend CodeIgniter 4 + SQL Server, frontend React + Vite. Versi demo yang ter-deploy berjalan tanpa backend — login, dashboard, CRUD produk, transaksi stok, dan order produksi memakai data contoh di browser.",
     stack: ["CodeIgniter 4", "SQL Server", "React", "TypeScript", "JWT"],
     highlight: "Full-Stack",
     repo: "https://github.com/Akbarzn/battery-stock-manager",
@@ -282,7 +282,7 @@ export const education = [
     school: "Universitas Langlangbuana, Bandung",
     degree: "S1 Teknik Informatika — IPK 3,55 / 4,00",
     period: "2022 – 2026",
-    detail: "Peminatan Cyber Security.",
+    detail: "Lulus Oktober 2026.",
   },
   {
     school: "Pondok Pesantren Al-Basyariah 2",

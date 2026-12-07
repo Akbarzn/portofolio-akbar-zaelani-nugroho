@@ -91,13 +91,13 @@ export default function Home() {
           <SectionHeading
             kicker="Tentang"
             title="Developer yang juga paham keamanan"
-            desc="Lulusan S1 Teknik Informatika Universitas Langlangbuana (IPK 3,55/4,00) dengan peminatan Cyber Security. Tertarik berkarier di Full-Stack Web Development, Cyber Security, Penetration Testing, dan SOC."
+            desc="Lulusan S1 Teknik Informatika Universitas Langlangbuana (IPK 3,55/4,00). Tertarik berkarier di Full-Stack Web Development, Cyber Security, Penetration Testing, dan SOC."
           />
           <div className="grid gap-4 md:grid-cols-3">
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
               <h3 className="font-bold text-white">🛠️ Full-Stack</h3>
               <p className="mt-2 text-sm leading-relaxed text-zinc-400">
-                Membangun web app end-to-end: Laravel, Vue, React / Next.js, Node + Express, REST API, MySQL + Prisma, JWT &amp; RBAC.
+                Membangun web app end-to-end: Laravel, CodeIgniter 4, Vue, React / Next.js, Node + Express, REST API, MySQL + Prisma, JWT &amp; RBAC.
               </p>
             </div>
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
